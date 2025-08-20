@@ -1,0 +1,34 @@
+{
+  "ejercicios": [
+    {
+      "nombre": "Press inclinado con mancuernas",
+      "series": 3,
+      "tipo": "pecho"
+    },
+    {
+      "nombre": "Remo con mancuernas en banco inclinado",
+      "series": 3,
+      "tipo": "espalda"
+    },
+    {
+      "nombre": "Curl de bíceps",
+      "series": 3,
+      "tipo": "bíceps"
+    },
+    {
+      "nombre": "Press militar",
+      "series": 3,
+      "tipo": "hombros"
+    },
+    {
+      "nombre": "Press francés",
+      "series": 3,
+      "tipo": "tríceps"
+    },
+    {
+      "nombre": "Vuelos laterales",
+      "series": 3,
+      "tipo": "hombros"
+    }
+  ]
+}
